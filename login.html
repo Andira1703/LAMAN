@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halaman Login</title>
+
+  <!-- Hubungkan dengan file CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="login-box">
+    <img src="LOGO.png" alt="logo unhas" class="logo" />
+    <h2>Silakan login untuk mengakses tugas mahasiswa</h2>
+
+    <form onsubmit="return loginUser(event)">
+      <input type="text" id="username" placeholder="Nama pengguna" required><br>
+      <input type="password" id="password" placeholder="Kata sandi" required><br>
+      <button type="submit">Masuk</button>
+      <a href="#">Instruksi login</a>
+      <p id="errorMsg" class="error"></p>
+    </form>
+  </div>
+  
+  <script>
+    function loginUser(event) {
+      event.preventDefault();
+
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+      const errorMsg = document.getElementById("errorMsg");
+
+      const users = [
+        { username: "Andira", password: "APTX", role: "admin" },
+        { username: "dosen", password: "fisika", role: "dosen" },
+        { username: "asisten", password: "fisika", role: "asisten" }
+      ];
+
+      const foundUser = users.find(u => u.username === user && u.password === pass);
+
+      if (foundUser) {
+        window.location.href = "home.html";
+      } else {
+        errorMsg.textContent = "Username atau password salah!";
+      }
+    }
+  </script>
+</body>
+</html>

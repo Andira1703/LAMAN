@@ -1,0 +1,109 @@
+/* --- Gaya Utama Halaman --- */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #89f7fe, #66a6ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* --- Kotak Utama --- */
+.container {
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 80%;
+  max-width: 600px;
+}
+
+/* --- Judul dan Subjudul --- */
+h1 {
+  color: black;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: black;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* --- Tabel Data Diri --- */
+table {
+  margin: 0 auto;
+  font-size: 20px;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 10px 20px;
+  border: 1px solid #000;
+}
+/* --- Halaman Login --- */
+.login-box {
+  background-color: white;
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: black;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #66a6ff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #4b8ef0;
+}
+
+a {
+  display: block;
+  margin-top: 10px;
+  color: #0077cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}

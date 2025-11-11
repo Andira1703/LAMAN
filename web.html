@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Andira's Web</title>
+   
+  </head>
+  <body>
+    <h2>WELCOME</h2>
+
+    <div id="popup">
+      <p>Halo! Selamat Datang di Web Saya</p>
+      <button onclick="hidePopup()">Tutup</button>
+    </div>
+
+    <script>
+      window.onload = function () {
+        showPopup();
+      };
+
+      function showPopup() {
+        document.getElementById("popup").style.display = "block";
+      }
+
+      function hidePopup() {
+        document.getElementById("popup").style.display = "none";
+      }
+
+      var a = 10;
+      a += 5; // sama seperti a = a + 5
+      document.write("Hasil assignment: " + a + "<br>");
+    </script>
+
+    <!-- Operator Pembanding -->
+    <script>
+      var m = 4;
+      var n = 2;
+
+      if (m > n) {
+        document.write("m lebih besar dari n <br>");
+      }
+    </script>
+
+    <!-- Operator Logika -->
+    <script>
+      var nilai = 76;
+
+      if (nilai >= 80) {
+        document.write("Nilai: A <br>");
+      } else if (nilai >= 70 && nilai < 80) {
+        document.write("Nilai: B <br>");
+      } else if (nilai >= 60 && nilai < 70) {
+        document.write("Nilai: C <br>");
+      } else {
+        document.write("Nilai: D <br>");
+      }
+    </script>
+  </body>
+</html>
